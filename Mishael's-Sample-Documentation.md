@@ -1,3 +1,7 @@
+TABLE OF CONTENT
+1. [Binance Application](#Binance-Application)
+
+
 # Binance Application
 ## How to Use Binance P2P
 Follow the simple steps outlined below:
